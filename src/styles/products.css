@@ -1,0 +1,113 @@
+.products{
+
+padding:120px 8%;
+
+}
+
+.section-title{
+
+text-align:center;
+margin-bottom:70px;
+
+}
+
+.section-title span{
+
+color:var(--gold);
+font-weight:700;
+letter-spacing:2px;
+
+}
+
+.section-title h2{
+
+font-family:"Playfair Display",serif;
+font-size:3rem;
+margin:18px 0;
+
+}
+
+.section-title p{
+
+max-width:650px;
+margin:auto;
+opacity:.75;
+line-height:1.8;
+
+}
+
+.product-grid{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:35px;
+
+}
+
+.product-card{
+
+background:white;
+border-radius:28px;
+overflow:hidden;
+box-shadow:var(--shadow);
+
+transition:var(--transition);
+
+}
+
+.product-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.product-card img{
+
+width:100%;
+height:260px;
+object-fit:cover;
+
+}
+
+.product-card h3{
+
+padding:24px 24px 10px;
+
+font-size:1.5rem;
+
+}
+
+.product-card p{
+
+padding:0 24px;
+
+line-height:1.8;
+opacity:.75;
+
+}
+
+.card-btn{
+
+display:inline-block;
+
+margin:25px 24px 30px;
+
+text-decoration:none;
+
+background:var(--coffee);
+
+color:white;
+
+padding:14px 24px;
+
+border-radius:999px;
+
+transition:var(--transition);
+
+}
+
+.card-btn:hover{
+
+transform:translateY(-3px);
+
+}

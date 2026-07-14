@@ -1,11 +1,11 @@
 import "./styles/style.css";
 
-import Navbar from "./components/navbar";
-import Hero from "./components/hero";
-import Products from "./components/products";
+import Navbar from "./components/Navbar";
+import HeroSection from "./components/HeroSection";
+import ProductsSection from "./components/ProductsSection";
 
 document.querySelector("#app").innerHTML = `
     ${Navbar()}
-    ${Hero()}
-    ${Products()}
+    ${HeroSection()}
+    ${ProductsSection()}
 `;

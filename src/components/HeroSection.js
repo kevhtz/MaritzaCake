@@ -1,6 +1,6 @@
 import heroImage from "../images/hero.png";
 
-export default function Hero() {
+export default function HeroSection() {
     return `
 <section class="hero">
 
@@ -8,9 +8,9 @@ export default function Hero() {
 
 <div class="hero-content">
 
-<p class="subtitle">
-INDONESIAN ARTISAN BAKERY
-</p>
+<span class="subtitle">
+Indonesian Artisan Bakery
+</span>
 
 <h1>
 Every Slice<br>
@@ -18,18 +18,18 @@ Tells A Story
 </h1>
 
 <p class="description">
-Handcrafted marble cakes, puding lumut, and puding regal inspired by Indonesian traditions.
+Freshly handcrafted marble cakes, puding lumut and puding regal inspired by Indonesian traditions and made with love for every celebration.
 </p>
 
 <div class="hero-buttons">
 
-<button class="primary-btn">
+<a href="#products" class="primary-btn">
 Explore Menu
-</button>
+</a>
 
-<button class="secondary-btn">
+<a href="#" class="secondary-btn">
 Our Story
-</button>
+</a>
 
 </div>
 
@@ -37,9 +37,9 @@ Our Story
 
 <div class="hero-image">
 
-<img src="${heroImage}" alt="Maritza Cake">
-
 <div class="image-glow"></div>
+
+<img src="${heroImage}" alt="Maritza Cake">
 
 </div>
 
