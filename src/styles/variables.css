@@ -1,0 +1,19 @@
+:root{
+
+    --bg:#FAF6F0;
+
+    --surface:#FFFFFF;
+
+    --text:#3A2418;
+
+    --coffee:#6B4423;
+
+    --gold:#C8A15A;
+
+    --shadow:0 25px 60px rgba(0,0,0,.12);
+
+    --radius:28px;
+
+    --transition:.35s cubic-bezier(.22,1,.36,1);
+
+}

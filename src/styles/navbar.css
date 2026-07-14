@@ -1,0 +1,85 @@
+.header{
+
+position:fixed;
+top:25px;
+left:0;
+width:100%;
+display:flex;
+justify-content:center;
+z-index:1000;
+
+}
+
+.navbar{
+
+width:min(1200px,92%);
+padding:16px 28px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(255,255,255,.45);
+
+backdrop-filter:blur(18px);
+
+-webkit-backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.4);
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.logo{
+
+font-family:"Playfair Display",serif;
+font-size:2rem;
+font-weight:700;
+
+}
+
+.nav-links{
+
+display:flex;
+gap:40px;
+list-style:none;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+color:var(--text);
+font-weight:600;
+position:relative;
+transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+color:var(--gold);
+
+}
+
+.order-btn{
+
+padding:14px 24px;
+border-radius:999px;
+background:var(--coffee);
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+
+}
+
+.order-btn:hover{
+
+transform:translateY(-3px);
+box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
