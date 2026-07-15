@@ -1,4 +1,4 @@
-const phoneNumber = "6281234567890"; // Replace with your WhatsApp number
+const phoneNumber = "6281295532245"; // Replace with your WhatsApp number
 
 export default function ProductCard(product) {
     return `
