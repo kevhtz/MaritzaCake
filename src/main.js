@@ -5,6 +5,17 @@
 import "./styles/style.css";
 
 // ==========================================
+// Libraries
+// ==========================================
+
+import Lenis from "lenis";
+
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+// ==========================================
 // Components
 // ==========================================
 
@@ -25,7 +36,7 @@ import { playIntroAnimation } from "./animations/intro";
 import { navbarScroll } from "./scripts/navbar";
 
 // ==========================================
-// Render
+// Render Website
 // ==========================================
 
 document.querySelector("#app").innerHTML = `
@@ -57,27 +68,63 @@ ${Footer()}
 `;
 
 // ==========================================
+// Start Website
+// ==========================================
 
 navbarScroll();
 
-window.addEventListener("load",()=>{
+window.addEventListener("load", () => {
 
-playIntroAnimation();
+    playIntroAnimation();
 
 });
 
 // ==========================================
-// Progress Bar
+// Lenis Smooth Scroll
 // ==========================================
 
-const progressBar=document.querySelector(".progress-bar");
+const lenis = new Lenis({
 
-window.addEventListener("scroll",()=>{
+    duration: 1.05,
 
-const scrollTop=window.scrollY;
+    smoothWheel: true,
 
-const pageHeight=document.documentElement.scrollHeight-window.innerHeight;
+    wheelMultiplier: 1,
 
-progressBar.style.width=(scrollTop/pageHeight)*100+"%";
+    touchMultiplier: 1.2,
+
+    easing: (t) => 1 - Math.pow(1 - t, 4)
+
+});
+
+// Sync Lenis with GSAP
+
+lenis.on("scroll", ScrollTrigger.update);
+
+gsap.ticker.add((time) => {
+
+    lenis.raf(time * 1000);
+
+});
+
+gsap.ticker.lagSmoothing(0);
+
+// ==========================================
+// Scroll Progress Bar
+// ==========================================
+
+const progressBar = document.querySelector(".progress-bar");
+
+window.addEventListener("scroll", () => {
+
+    const scrollTop = window.scrollY;
+
+    const pageHeight =
+        document.documentElement.scrollHeight -
+        window.innerHeight;
+
+    const progress = (scrollTop / pageHeight) * 100;
+
+    progressBar.style.width = progress + "%";
 
 });
