@@ -1,6 +1,5 @@
 // ==========================================
-// Maritza Cake - Premium Navbar
-// Sprint 4
+// Maritza Cake - Navbar v3
 // ==========================================
 
 import logo from "../assets/logo/logo.png";
@@ -24,39 +23,67 @@ export default function Navbar() {
 
         </a>
 
-
-        <!-- Navigation -->
+        <!-- Desktop Navigation -->
 
         <ul class="nav-links">
 
-            <li>
-                <a href="#">Home</a>
-            </li>
+            <li><a href="#">Home</a></li>
 
-            <li>
-                <a href="#products">Products</a>
-            </li>
+            <li><a href="#products">Products</a></li>
 
-            <li>
-                <a href="#about">About</a>
-            </li>
+            <li><a href="#about">About</a></li>
 
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
+            <li><a href="#contact">Contact</a></li>
 
         </ul>
 
+        <!-- Desktop Button -->
 
-        <!-- CTA -->
+        <a
+            href="https://wa.me/6281295532245"
+            target="_blank"
+            class="order-btn"
+        >
+            🍰 Order Now
+        </a>
 
-        <a href="#" class="order-btn">
+        <!-- Mobile Hamburger -->
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open Menu"
+        >
+
+            ☰
+
+        </button>
+
+    </nav>
+
+    <!-- Mobile Menu -->
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="#">Home</a>
+
+        <a href="#products">Products</a>
+
+        <a href="#about">About</a>
+
+        <a href="#contact">Contact</a>
+
+        <a
+            href="https://wa.me/6281295532245"
+            target="_blank"
+            class="mobile-order"
+        >
 
             🍰 Order Now
 
         </a>
 
-    </nav>
+    </div>
 
 </header>
 
