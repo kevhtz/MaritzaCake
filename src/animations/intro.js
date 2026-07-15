@@ -1,48 +1,61 @@
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export function playIntroAnimation() {
 
-    gsap.from(".navbar", {
-        y: -80,
+    // ==========================================
+    // Hero
+    // ==========================================
+
+    gsap.from(".hero-content > *", {
+        y: 50,
         opacity: 0,
-        duration: 0.8,
+        duration: 0.9,
+        stagger: 0.15,
         ease: "power3.out"
     });
 
-    gsap.from(".subtitle", {
-        x: -40,
+    gsap.from(".hero-image", {
+        x: 80,
         opacity: 0,
-        duration: 0.6,
-        delay: 0.3
+        duration: 1,
+        ease: "power3.out"
     });
 
-    gsap.from(".hero-content h1", {
+    // ==========================================
+    // Products Title
+    // ==========================================
+
+    gsap.from(".section-title", {
+        scrollTrigger: {
+            trigger: ".section-title",
+            start: "top 80%",
+            toggleActions: "play none none none"
+        },
         y: 40,
         opacity: 0,
+        duration: 0.8
+    });
+
+    // ==========================================
+    // Product Cards
+    // ==========================================
+
+    gsap.from(".product-card", {
+        scrollTrigger: {
+            trigger: ".product-grid",
+            start: "top 75%",
+            toggleActions: "play none none none",
+            once: true
+        },
+        y: 50,
+        opacity: 0,
+        stagger: 0.18,
         duration: 0.8,
-        delay: 0.5
-    });
-
-    gsap.from(".description", {
-        y: 30,
-        opacity: 0,
-        duration: 0.6,
-        delay: 0.8
-    });
-
-    gsap.from(".hero-buttons > *", {
-        y: 20,
-        opacity: 0,
-        stagger: 0.15,
-        duration: 0.5,
-        delay: 1
-    });
-
-    gsap.from(".hero-image", {
-        scale: 0.9,
-        opacity: 0,
-        duration: 0.8,
-        delay: 0.8
+        ease: "power3.out",
+        clearProps: "all"
     });
 
 }

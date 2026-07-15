@@ -1,32 +1,48 @@
+// ==========================================
+// Styles
+// ==========================================
+
 import "./styles/style.css";
 
-import Lenis from "@studio-freight/lenis";
+// ==========================================
+// Components
+// ==========================================
 
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import ProductsSection from "./components/ProductsSection";
+import AboutSection from "./components/AboutSection";
+import GallerySection from "./components/GallerySection";
+import ContactSection from "./components/ContactSection";
+import Footer from "./components/Footer";
+
+// ==========================================
+// Animations
+// ==========================================
 
 import { playIntroAnimation } from "./animations/intro";
+import { navbarScroll } from "./scripts/navbar";
+
+// ==========================================
+// Render Website
+// ==========================================
 
 document.querySelector("#app").innerHTML = `
     ${Navbar()}
     ${HeroSection()}
     ${ProductsSection()}
+    ${AboutSection()}
+    ${GallerySection()}
+    ${ContactSection()}
+    ${Footer()}
 `;
 
-const lenis = new Lenis({
-    duration: 0.8,
-    easing: (t) => 1 - Math.pow(1 - t, 4),
-    smoothWheel: true,
-    wheelMultiplier: 0.8,
-    touchMultiplier: 1,
+// ==========================================
+// Start Website
+// ==========================================
+
+navbarScroll();
+
+window.addEventListener("load", () => {
+    playIntroAnimation();
 });
-
-function raf(time) {
-    lenis.raf(time);
-    requestAnimationFrame(raf);
-}
-
-requestAnimationFrame(raf);
-
-playIntroAnimation();

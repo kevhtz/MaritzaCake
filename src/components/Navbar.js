@@ -1,26 +1,65 @@
+// ==========================================
+// Maritza Cake - Premium Navbar
+// Sprint 4
+// ==========================================
+
+import logo from "../assets/logo/logo.png";
+
 export default function Navbar() {
+
     return `
+
 <header class="header">
 
-<nav class="navbar">
+    <nav class="navbar">
 
-<div class="logo">
-Maritza Cake
-</div>
+        <!-- Logo -->
 
-<ul class="nav-links">
-<li><a href="#">Home</a></li>
-<li><a href="#products">Products</a></li>
-<li><a href="#">About</a></li>
-<li><a href="#">Contact</a></li>
-</ul>
+        <a href="#" class="logo">
 
-<a class="order-btn" href="#">
-Order Now
-</a>
+            <img
+                src="${logo}"
+                alt="Maritza Cake Logo"
+            >
 
-</nav>
+        </a>
+
+
+        <!-- Navigation -->
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#">Home</a>
+            </li>
+
+            <li>
+                <a href="#products">Products</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+
+        <!-- CTA -->
+
+        <a href="#" class="order-btn">
+
+            🍰 Order Now
+
+        </a>
+
+    </nav>
 
 </header>
+
 `;
+
 }

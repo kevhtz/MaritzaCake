@@ -1,5 +1,12 @@
 @import "./variables.css";
 @import "./globals.css";
+
 @import "./navbar.css";
 @import "./hero.css";
 @import "./products.css";
+@import "./about.css";
+@import "./gallery.css";
+@import "./contact.css";
+@import "./footer.css";
+
+@import "./animations.css";
