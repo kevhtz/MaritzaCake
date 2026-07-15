@@ -5,15 +5,10 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function playIntroAnimation() {
 
-    // Navbar
-    gsap.from(".navbar", {
-        y: -80,
-        opacity: 0,
-        duration: 0.8,
-        ease: "power3.out"
-    });
-
+    // ==========================================
     // Hero
+    // ==========================================
+
     gsap.from(".hero-content > *", {
         y: 50,
         opacity: 0,
@@ -29,7 +24,10 @@ export function playIntroAnimation() {
         ease: "power3.out"
     });
 
+    // ==========================================
     // Products Title
+    // ==========================================
+
     gsap.from(".section-title", {
         scrollTrigger: {
             trigger: ".section-title",
@@ -41,20 +39,23 @@ export function playIntroAnimation() {
         duration: 0.8
     });
 
-// Product Cards
-gsap.from(".product-card", {
-    scrollTrigger: {
-        trigger: ".product-grid",
-        start: "top 75%",
-        toggleActions: "play none none none",
-        once: true
-    },
-    y: 50,
-    opacity: 0,
-    stagger: 0.18,
-    duration: 0.8,
-    ease: "power3.out",
-    clearProps: "all"
-});
+    // ==========================================
+    // Product Cards
+    // ==========================================
+
+    gsap.from(".product-card", {
+        scrollTrigger: {
+            trigger: ".product-grid",
+            start: "top 75%",
+            toggleActions: "play none none none",
+            once: true
+        },
+        y: 50,
+        opacity: 0,
+        stagger: 0.18,
+        duration: 0.8,
+        ease: "power3.out",
+        clearProps: "all"
+    });
 
 }

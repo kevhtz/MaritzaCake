@@ -1,13 +1,9 @@
-// ===============================
-// Import Logo
-// ===============================
+// ==========================================
+// Maritza Cake - Premium Navbar
+// Sprint 4
+// ==========================================
 
 import logo from "../assets/logo/logo.png";
-
-
-// ===============================
-// Navbar Component
-// ===============================
 
 export default function Navbar() {
 
@@ -17,11 +13,7 @@ export default function Navbar() {
 
     <nav class="navbar">
 
-        <!-- ==========================
-             LOGO
-             Replace logo.png if you
-             ever redesign the logo.
-        =========================== -->
+        <!-- Logo -->
 
         <a href="#" class="logo">
 
@@ -33,10 +25,7 @@ export default function Navbar() {
         </a>
 
 
-        <!-- ==========================
-             Navigation Links
-             Add more pages here later.
-        =========================== -->
+        <!-- Navigation -->
 
         <ul class="nav-links">
 
@@ -49,24 +38,21 @@ export default function Navbar() {
             </li>
 
             <li>
-                <a href="#">About</a>
+                <a href="#about">About</a>
             </li>
 
             <li>
-                <a href="#">Contact</a>
+                <a href="#contact">Contact</a>
             </li>
 
         </ul>
 
 
-        <!-- ==========================
-             Main CTA Button
-             Replace with WhatsApp later.
-        =========================== -->
+        <!-- CTA -->
 
         <a href="#" class="order-btn">
 
-            Order Now
+            🍰 Order Now
 
         </a>
 
