@@ -4,13 +4,14 @@ export function navbarScroll() {
     const menuToggle = document.querySelector("#menuToggle");
     const mobileMenu = document.querySelector("#mobileMenu");
 
-    // ==========================
-    // Shrink Navbar On Scroll
-    // ==========================
+    // ==========================================
+    // Navbar Scroll
+    // ==========================================
 
     window.addEventListener("scroll", () => {
 
-        if (window.scrollY > 50) {
+        // Don't switch until the user is mostly past the hero
+        if (window.scrollY > 220) {
 
             header.classList.add("scrolled");
 
@@ -22,9 +23,9 @@ export function navbarScroll() {
 
     });
 
-    // ==========================
-    // Mobile Menu Toggle
-    // ==========================
+    // ==========================================
+    // Mobile Menu
+    // ==========================================
 
     if (menuToggle && mobileMenu) {
 
@@ -32,14 +33,9 @@ export function navbarScroll() {
 
             mobileMenu.classList.toggle("active");
 
-            menuToggle.textContent =
-                mobileMenu.classList.contains("active")
-                    ? "✕"
-                    : "☰";
+            menuToggle.classList.toggle("active");
 
         });
-
-        // Close menu after clicking a link
 
         mobileMenu.querySelectorAll("a").forEach(link => {
 
@@ -47,7 +43,7 @@ export function navbarScroll() {
 
                 mobileMenu.classList.remove("active");
 
-                menuToggle.textContent = "☰";
+                menuToggle.classList.remove("active");
 
             });
 

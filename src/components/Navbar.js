@@ -1,5 +1,5 @@
 // ==========================================
-// Maritza Cake - Navbar v3
+// Maritza Cake - Navbar v4
 // ==========================================
 
 import logo from "../assets/logo/logo.png";
@@ -33,18 +33,22 @@ export default function Navbar() {
 
             <li><a href="#about">About</a></li>
 
+            <li><a href="#gallery">Gallery</a></li>
+
             <li><a href="#contact">Contact</a></li>
 
         </ul>
 
-        <!-- Desktop Button -->
+        <!-- Desktop CTA -->
 
         <a
             href="https://wa.me/6281295532245"
             target="_blank"
             class="order-btn"
         >
+
             🍰 Order Now
+
         </a>
 
         <!-- Mobile Hamburger -->
@@ -55,7 +59,11 @@ export default function Navbar() {
             aria-label="Open Menu"
         >
 
-            ☰
+            <span></span>
+
+            <span></span>
+
+            <span></span>
 
         </button>
 
@@ -63,13 +71,18 @@ export default function Navbar() {
 
     <!-- Mobile Menu -->
 
-    <div class="mobile-menu" id="mobileMenu">
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+    >
 
         <a href="#">Home</a>
 
         <a href="#products">Products</a>
 
         <a href="#about">About</a>
+
+        <a href="#gallery">Gallery</a>
 
         <a href="#contact">Contact</a>
 
