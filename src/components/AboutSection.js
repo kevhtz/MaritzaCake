@@ -37,7 +37,7 @@ export default function AboutSection() {
 
                 <div class="stat">
 
-                    <h3>500+</h3>
+                    <h3 class="counter" data-target="500">0</h3>
 
                     <p>Happy Customers</p>
 
@@ -45,15 +45,15 @@ export default function AboutSection() {
 
                 <div class="stat">
 
-                    <h3>4.9★</h3>
+                    <h3 class="counter" data-target="4.9">0</h3>
 
-                    <p>Customer Rating</p>
+                    <p>Customer Rating ★</p>
 
                 </div>
 
                 <div class="stat">
 
-                    <h3>100%</h3>
+                    <h3 class="counter" data-target="100">0</h3>
 
                     <p>Homemade</p>
 

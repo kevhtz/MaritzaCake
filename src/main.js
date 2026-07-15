@@ -15,6 +15,7 @@ import AboutSection from "./components/AboutSection";
 import GallerySection from "./components/GallerySection";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
+import SectionDivider from "./components/SectionDivider";
 
 // ==========================================
 // Animations
@@ -24,25 +25,59 @@ import { playIntroAnimation } from "./animations/intro";
 import { navbarScroll } from "./scripts/navbar";
 
 // ==========================================
-// Render Website
+// Render
 // ==========================================
 
 document.querySelector("#app").innerHTML = `
-    ${Navbar()}
-    ${HeroSection()}
-    ${ProductsSection()}
-    ${AboutSection()}
-    ${GallerySection()}
-    ${ContactSection()}
-    ${Footer()}
+
+<div class="progress-bar"></div>
+
+${Navbar()}
+
+${HeroSection()}
+
+${SectionDivider()}
+
+${ProductsSection()}
+
+${SectionDivider()}
+
+${AboutSection()}
+
+${SectionDivider()}
+
+${GallerySection()}
+
+${SectionDivider()}
+
+${ContactSection()}
+
+${Footer()}
+
 `;
 
-// ==========================================
-// Start Website
 // ==========================================
 
 navbarScroll();
 
-window.addEventListener("load", () => {
-    playIntroAnimation();
+window.addEventListener("load",()=>{
+
+playIntroAnimation();
+
+});
+
+// ==========================================
+// Progress Bar
+// ==========================================
+
+const progressBar=document.querySelector(".progress-bar");
+
+window.addEventListener("scroll",()=>{
+
+const scrollTop=window.scrollY;
+
+const pageHeight=document.documentElement.scrollHeight-window.innerHeight;
+
+progressBar.style.width=(scrollTop/pageHeight)*100+"%";
+
 });
