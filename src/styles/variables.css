@@ -1,19 +1,40 @@
 :root{
 
-    --bg:#FAF6F0;
+    /* ==========================================
+       Colors
+    ========================================== */
+
+    --bg:#FBF7F2;
 
     --surface:#FFFFFF;
 
-    --text:#3A2418;
+    --text:#382116;
 
-    --coffee:#6B4423;
+    --coffee:#7A4A24;
 
     --gold:#C8A15A;
 
-    --shadow:0 25px 60px rgba(0,0,0,.12);
+    --gold-light:#E4C784;
 
-    --radius:28px;
+    --gold-dark:#A87B2F;
 
-    --transition:.35s cubic-bezier(.22,1,.36,1);
+    --cream:#FFF7EC;
+
+    /* ==========================================
+       UI
+    ========================================== */
+
+    --shadow:
+    0 20px 50px rgba(0,0,0,.08);
+
+    --shadow-hover:
+    0 35px 80px rgba(0,0,0,.15);
+
+    --radius:30px;
+
+    --radius-small:18px;
+
+    --transition:
+    .35s cubic-bezier(.22,1,.36,1);
 
 }
